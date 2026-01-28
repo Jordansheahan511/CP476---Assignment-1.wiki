@@ -32,5 +32,9 @@
 - Established database structure and relationships (Users, Tasks, Task History/Logs)
 
 # Challenges and resolutions:
--Decision-making issues: by discussing options as a group, reaching a compromise or voting when needed, delegating specialized decisions to the most knowledgeable member, and documenting everything to keep the team aligned.
+-Selecting a project idea: Resolved by team discussion and consensus.
+- Uncertainty on project scope: Resolved by confirming main project idea as a team.
+- Aligning on priorities: Resolved by agreeing on task deadlines for the next meeting.
+- Decision-making issues: Resolved by discussing options as a group, reaching a compromise or voting when needed, delegating specialized decisions to the most knowledgeable member, and documenting everything to keep the team aligned.
+
 
