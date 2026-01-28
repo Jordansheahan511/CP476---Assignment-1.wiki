@@ -18,5 +18,3 @@
 - Challenge: Ensuring all milestone requirements were fully met
 - Resolution: The group reviewed the rubric together and cross-checked each section
 
-
-<img width="1836" height="959" alt="Screenshot 2026-01-27 at 7 46 34 PM" src="https://github.com/user-attachments/assets/b9f0cc78-a06a-4112-ae03-31ad1ddaa760" />
