@@ -6,7 +6,6 @@
 # Task Assignments:
 ## Jenna Leung:
 - Milestone 1: GitHub Setup
-- Milestone 3: Testing
 - Milestone 1: Design
 
 ## Jordan Sheahan:
@@ -16,9 +15,9 @@
 ## Archana Jagannathan:
 - Milestone 1: Planning & Requirements
 - Milestone 1: Data Planning
-- Finalized assignment idea
 
 # Progress Updates:
+- Finalized assignment idea
 - Allocated Tasks and due dates of the tasks. 
 - Began the Milestone 1 document, working as a group to complete.
 - Milestone 1 tasks were to be completed by the next meeting.
@@ -32,7 +31,7 @@
 - Established database structure and relationships (Users, Tasks, Task History/Logs)
 
 # Challenges and resolutions:
--Selecting a project idea: Resolved by team discussion and consensus.
+- Selecting a project idea: Resolved by team discussion and consensus.
 - Uncertainty on project scope: Resolved by confirming main project idea as a team.
 - Aligning on priorities: Resolved by agreeing on task deadlines for the next meeting.
 - Decision-making issues: Resolved by discussing options as a group, reaching a compromise or voting when needed, delegating specialized decisions to the most knowledgeable member, and documenting everything to keep the team aligned.
