@@ -28,6 +28,3 @@ Jenna: front end implementation, read me
 
 - Challenge: Avoiding last-minute integration surprises between front-end and back-end.
 - Resolution: The team agreed on expected request/response formats early and kept placeholder/stub routes consistent with those agreements.
-
-
-meeting 3
