@@ -11,7 +11,9 @@ Archana: updated Kanban, back-end set up
 Jenna: database design, read me
 
 # Progress Updates:
-- front end UI completed and began back-end set up 
+- Front end UI completed and began back-end set up 
+- Discussed database design and how to implement it
+- Updated Kanban and wiki
 - Constructed a plan of tasks to complete for next meeting in order to complete Milestone 2
 
 # Design / Architecture Decisions
