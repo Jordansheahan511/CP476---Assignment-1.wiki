@@ -1,5 +1,5 @@
 # Minutes of meetings:
-- Attendees: All members attended meeting online: Jenna, Archana, and Jordan
+- Attendees: Jenna, Archana, and Jordan (All members attended meeting online)
 - Topics Discussed: Review of Milestone 2 requirements and rubric, Confirmation that all required sections need to be included; working front-end, back-end set up, database design package, updated kanban, read me, and wiki blog
 
 # Task Assignments:
