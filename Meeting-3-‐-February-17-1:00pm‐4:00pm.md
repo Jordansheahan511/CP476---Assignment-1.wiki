@@ -4,11 +4,9 @@
 
 # Task Assignments:
 
-Jordan: front end implementation, wiki blog
-
-Archana: updated Kanban, back-end set up
-
-Jenna: database design, read me
+Jordan: responsible for the front-end implementation and contributed to the development of the project wiki blog.
+Archana: led the back-end setup and maintained updates to the Kanban board to track project progress.
+Jenna:  designed the database architecture and prepared the project README documentation.
 
 # Progress Updates:
 - Front end UI completed and began back-end set up 
