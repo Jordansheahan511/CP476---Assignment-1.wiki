@@ -22,10 +22,12 @@ Jenna: database design, read me
 - No structural or technology changes were introduced compared with Milestone 1, and we focused on completing and stabilizing the original design
 # Challenges and Resolutions
 - Challenge: Making sure the relevant rubric item and submission requirement was being satisfied.
-- Resolution: We reviewed the rubric collectively, mapped each deliverable to an owner, and verified completion before marking the milestone/task finished.
+Resolution: We reviewed the rubric collectively, mapped each deliverable to an owner, and verified completion before marking the milestone/task finished.
+
 - Challenge: Coordinating work across different parts of the stack while everyone worked remotely.
-- Resolution: Tasks were clearly assigned, progress was tracked on the Kanban board, and members confirmed integration expectations during check-ins (i.e. meetings)
+Resolution: Tasks were clearly assigned, progress was tracked on the Kanban board, and members confirmed integration expectations during check-ins (i.e. meetings)
+
 - Challenge: Making sure documentation was updated to align with implementation (README, wiki, database package).
-- Resolution: After code tasks were completed, we went through everything again to ensure instructions, diagrams, and descriptions matched the repository.
+Resolution: After code tasks were completed, we went through everything again to ensure instructions, diagrams, and descriptions matched the repository.
 - Challenge: Avoiding last-minute integration surprises between front-end and back-end.
-- Resolution: We agreed on expected request/response formats early and kept placeholders consistent with those agreements.
+Resolution: We agreed on expected request/response formats early and kept placeholders consistent with those agreements.
