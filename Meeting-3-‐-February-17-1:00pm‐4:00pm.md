@@ -6,7 +6,7 @@
 
 Jordan: front end implementation, wiki blog
 
-Archana: updated Kanban, back-end set up, 
+Archana: updated Kanban, back-end set up
 
 Jenna: database design, read me
 
