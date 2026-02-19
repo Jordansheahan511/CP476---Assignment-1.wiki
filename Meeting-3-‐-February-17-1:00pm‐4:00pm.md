@@ -8,7 +8,7 @@ Jordan: front end implementation, wiki blog
 
 Archana: updated Kanban, back-end set up, 
 
-Jenna: front end implementation, read me
+Jenna: database design, read me
 
 # Progress Updates:
 - front end UI completed and began back-end set up 
