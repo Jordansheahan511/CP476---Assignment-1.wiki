@@ -17,9 +17,9 @@ Jenna: database design, read me
 - Constructed a plan of tasks to complete for next meeting in order to complete Milestone 2
 
 # Design / Architecture Decisions
-- The system continues to follow a three-tier architecture separating presentation, application logic, and data storage. The front-end is responsible for user interaction and display, the back-end handles routing and business logic, and the database manages persistent data.
-- The front-end will communicate with the back-end through RESTful HTTP endpoints. During early development, some views may use mock data, but the interfaces are designed so real database integration can be plugged in without major UI refactoring.
-- No structural or technology changes were introduced compared with Milestone 1; the team focused on completing and stabilizing the originally approved design.
+- Continued to follow an architecture that separates presentation, application logic, and data storage (front end, back-end, database). Designed such that the front-end is responsible for user interaction and display, the back-end handles business logic, and the database manages persistent data.
+- The front-end will communicate with the back-end through RESTful HTTP endpoints. Since it is still in early development, some views are using mock data, but the interfaces are designed so real database integration can be plugged in without major UI changes
+- No structural or technology changes were introduced compared with Milestone 1, and we focused on completing and stabilizing the original design
 # Challenges and Resolutions
 - Challenge: Making sure the relevant rubric item and submission requirement was being satisfied.
  Resolution: The group reviewed the rubric collectively, mapped each deliverable to an owner, and verified completion before marking the milestone finished.
