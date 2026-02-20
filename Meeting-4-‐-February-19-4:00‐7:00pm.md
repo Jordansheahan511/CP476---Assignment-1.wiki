@@ -4,11 +4,11 @@
 
 # Task Assignments:
 
-Jordan: database design package and setup, wiki blog
+Jordan: Add foreign keys, Add constraints & data types, Test SQL scripts locally
 
-Archana: updated Kanban, back-end set up, 
+Archana:Verify server runs without errors, Update README with setup instructions, Update README with team contribution summary, Add progress entries to Activity Blog
 
-Jenna: database design package and setup, read me
+Jenna: Implement edit form UI, Implement delete action UI, Add basic client-side validation, Connect UI flow (even with mock data)
 
 # Progress Updates:
 - Milestone 2 has been completed and reviewed by all group members
