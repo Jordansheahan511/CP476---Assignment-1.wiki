@@ -4,9 +4,9 @@
 
 # Task Assignments:
 
-- Jordan Sheahan: responsible for the front-end implementation and contributed to the development of the project wiki blog.
-- Archana Jagannathan: led the back-end setup and maintained updates to the Kanban board to track project progress.
-- Jenna Leung:  designed the database architecture and prepared the project README documentation.
+- Jordan Sheahan: Design ER diagram, Define tables & relationships, Write SQL CREATE TABLE statements, Add primary keys
+- Archana Jagannathan: Initialize Node.js, Create runnable server entry point, Set up routes/controllers structure, Create placeholder endpoints (stubs)
+- Jenna Leung: Set up front-end project structure, Implement main layout/navigation, Implement list/view page UI, Implement create form UI
 
 # Progress Updates:
 - Front end UI completed and began back-end set up 
