@@ -1,6 +1,6 @@
 ## Meeting 5 ‐ March / Final Milestone 3 Completion
 
-### Minutes of meetings:
+## Minutes of meetings:
 
 - **Attendees:** All members attended meeting online: Jenna, Archana, and Jordan  
 - **Topics Discussed:**  
@@ -9,7 +9,7 @@
   - Final system walkthrough to ensure all core features (CRUD, authentication, filtering/sorting, assignment) work end-to-end with the database  
   - Review of test cases, results, and known limitations  
 
-### Task Assignments:
+## Task Assignments:
 
 - **Jordan:**  
   - Finalize database integration with back-end  
@@ -26,7 +26,7 @@
   - Record and organize demo video  
   - Finalize README (execution steps, setup instructions) and submission packaging  
 
-### Progress Updates:
+## Progress Updates:
 
 - Full-stack integration has been successfully completed, with the front-end, back-end, and database fully connected  
 - All core features (create, view, update, delete tasks; authentication; assignment; filtering/sorting) are functional and tested  
@@ -35,7 +35,7 @@
 - README has been finalized with clear setup and execution instructions  
 - GitHub Kanban board has been updated to reflect completed tasks  
 
-### Design / Architecture Decisions
+## Design / Architecture Decisions
 
 - A **full-stack integration approach** was used to connect the front-end, back-end, and database, ensuring that all features operate on real data rather than mock data  
 - The system follows a **layered architecture**, separating responsibilities between UI (front-end), logic (back-end), and data (database)  
@@ -46,7 +46,7 @@
 - The team prioritized **end-to-end functionality first**, followed by refinements and validation  
 - Documentation (README, testing report, wiki) was completed alongside development to maintain accuracy and completeness  
 
-### Challenges and Resolutions
+## Challenges and Resolutions
 
 - **Challenge:** Integrating front-end, back-end, and database components smoothly  
   **Resolution:** The team tested features incrementally (one feature at a time) to ensure proper data flow and quickly identify issues  
