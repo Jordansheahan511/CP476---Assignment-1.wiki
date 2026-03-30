@@ -5,63 +5,65 @@
 - **Attendees:** All members attended meeting online: Jenna, Archana, and Jordan  
 - **Topics Discussed:**  
   - Review of Milestone 3 requirements and rubric  
-  - Confirmation of final deliverables: full-stack integration, testing summary report, demo video, updated README, final Kanban, and final wiki reflection  
-  - Final system walkthrough to ensure all core features (CRUD, authentication, filtering/sorting, assignment) work end-to-end with the database  
-  - Review of test cases, results, and known limitations  
+  - Breakdown of final deliverables based on Kanban tasks: Integration, Validation & Security, Testing, Finalization, and Demo & Presentation  
+  - Final system walkthrough to confirm all features work end-to-end with database integration  
+  - Review of testing results, validation/security limitations, and final submission components  
 
 ## Task Assignments:
 
-- **Jordan:**  
-  - Finalize database integration with back-end  
-  - Ensure all queries, relationships, and persistence are working correctly  
-  - Assist with testing data consistency and edge cases  
+- **Jordan (Integration & Backend Support):**  
+  - Complete full-stack integration between front-end, back-end, and database  
+  - Ensure database relationships, queries, and persistence are functioning correctly  
+  - Support testing by validating data consistency and edge cases  
 
-- **Archana:**  
-  - Finalize front-end UI and ensure all components are connected to live back-end data  
-  - Ensure UI consistency and proper user flow across all pages  
-  - Assist with testing and validating user interactions  
+- **Archana (Front-End & Finalization):**  
+  - Finalize front-end UI and connect all components to live back-end data  
+  - Ensure consistent UI/UX across all pages and workflows  
+  - Assist with final polish and preparation for demo  
 
-- **Jenna:**  
-  - Complete testing summary report (test cases, results, limitations)  
-  - Record and organize demo video  
-  - Finalize README (execution steps, setup instructions) and submission packaging  
+- **Jenna (Testing, Validation & Demo):**  
+  - Complete testing summary report (test cases, results, known limitations)  
+  - Review validation and security gaps (input validation, sharing limitations)  
+  - Record demo video and finalize README and submission packaging  
 
 ## Progress Updates:
 
-- Full-stack integration has been successfully completed, with the front-end, back-end, and database fully connected  
-- All core features (create, view, update, delete tasks; authentication; assignment; filtering/sorting) are functional and tested  
-- Testing summary report has been completed, including test cases, results, and identified limitations  
-- Demo video has been recorded, demonstrating system functionality and workflow  
-- README has been finalized with clear setup and execution instructions  
-- GitHub Kanban board has been updated to reflect completed tasks  
+- **Milestone 3 – Integration:**  
+  - Successfully connected front-end, back-end, and database  
+  - All CRUD operations and workflows function using real data  
+
+- **Milestone 3 – Validation & Security:**  
+  - Basic validation implemented (required fields, email format)  
+  - Identified limitations in input validation and sharing security  
+
+- **Milestone 3 – Testing:**  
+  - Completed 20 test cases covering all core features  
+  - Majority of tests passed, with one failure in validation/security  
+
+- **Milestone 3 – Finalization:**  
+  - README completed with setup instructions  
+  - All documentation finalized and aligned with project implementation  
+
+- **Milestone 3 – Demo & Presentation:**  
+  - Demo video recorded showing full system workflow  
+  - Key features and architecture clearly presented  
 
 ## Design / Architecture Decisions
 
-- A **full-stack integration approach** was used to connect the front-end, back-end, and database, ensuring that all features operate on real data rather than mock data  
-- The system follows a **layered architecture**, separating responsibilities between UI (front-end), logic (back-end), and data (database)  
-- The back-end was structured to handle **data validation, routing, and database communication**, ensuring consistency and data integrity  
-- The front-end was designed to focus on **user experience and clear interaction flow**, including real-time updates and feedback  
-- CRUD operations were implemented consistently across all features to ensure a complete and reliable workflow  
-- Testing was aligned with **user stories and acceptance criteria** from earlier milestones to ensure all requirements were met  
-- The team prioritized **end-to-end functionality first**, followed by refinements and validation  
-- Documentation (README, testing report, wiki) was completed alongside development to maintain accuracy and completeness  
+- A **full-stack integration approach** was used to connect all layers of the application, ensuring real data flow across the system  
+- The system follows a **layered architecture** (front-end, back-end, database), allowing separation of concerns and easier debugging  
+- The back-end handles **data validation, routing, and database communication**, ensuring consistency and integrity  
+- The front-end focuses on **user experience**, providing clear feedback and intuitive workflows  
+- CRUD functionality was implemented consistently across all features to support a complete task lifecycle  
+- Testing was based on **user stories and acceptance criteria** from earlier milestones to ensure requirement coverage  
+- The team prioritized **functional completion first**, followed by validation, testing, and documentation  
+- Documentation and deliverables (README, testing report, demo) were completed alongside development for accuracy  
 
 ## Challenges and Resolutions
+## Challenges and Resolutions
 
-- **Challenge:** Integrating front-end, back-end, and database components smoothly  
-  **Resolution:** The team tested features incrementally (one feature at a time) to ensure proper data flow and quickly identify issues  
+- **Challenge:** Ensuring the demo presentation clearly showcased all core features within the time limit  
+  **Resolution:** The team planned and practiced the demo flow in advance, focusing on a smooth end-to-end workflow to highlight key functionalities efficiently  
 
-- **Challenge:** Debugging issues between UI actions and database updates  
-  **Resolution:** Console logging and step-by-step verification of requests and responses were used to trace and fix errors  
-
-- **Challenge:** Ensuring all features worked correctly with real data instead of mock data  
-  **Resolution:** Mock data was gradually replaced with live database connections, and each feature was re-tested thoroughly  
-
-- **Challenge:** Identifying and documenting edge cases during testing  
-  **Resolution:** A structured test case table was created to systematically verify all features and capture failures  
-
-- **Challenge:** Time management for final deliverables (testing, demo, documentation)  
-  **Resolution:** Tasks were clearly divided among team members, allowing parallel completion of testing, documentation, and video recording  
-
-- **Challenge:** Handling security and validation limitations discovered during testing  
-  **Resolution:** Issues were documented clearly in the testing summary report (e.g., limited input validation, unrestricted sharing), and acknowledged as areas for future improvement  
+- **Challenge:** Coordinating speaking roles and transitions during the demo video  
+  **Resolution:** Responsibilities were clearly assigned, and the team rehearsed transitions to ensure a smooth and professional presentation  
